@@ -1,0 +1,10 @@
+name            = "ghibli-api-worker"
+main            = "src/index.js"
+compatibility_date = "2024-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+# ── Edge cache via Cache API ──────────────────────────────────────────────────
+# No KV or D1 needed — we use the built-in CF Cache API for free.
+
+[observability]
+enabled = true          # Enables Workers Logs in the CF dashboard
